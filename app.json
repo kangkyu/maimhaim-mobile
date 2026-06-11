@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "maimhaim-mobile",
+    "name": "마임하임",
     "slug": "maimhaim-mobile",
+    "scheme": "maimhaim",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -19,6 +20,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-audio"
+    ]
   }
 }
