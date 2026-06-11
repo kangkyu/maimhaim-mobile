@@ -4,6 +4,8 @@ A React Native (Expo) mobile client for the **MaimHaim** Hebrew/Greek original-l
 study app. It talks to the same Flask JSON API as the web frontend (`MaimHaim_Bible2/web`) and
 mirrors its features.
 
+<img width="544" height="1036" alt="Screenshot 2026-06-10 at 6 13 33 PM" src="https://github.com/user-attachments/assets/8eb036ae-aca1-4eaf-bdda-f96500634044" />
+
 ## Features
 
 | Tab | Screen | Notes |
